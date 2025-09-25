@@ -1,0 +1,13 @@
+Results summary:\n\nCreate DB:\nInserting plants... 2000
+Inserting gardeners... 3000
+Inserting plant_sales... 30000
+DB created as db_garden.sqlite
+\n\nBenchmark:\nRunning queries without index...
+q1 (0.0073740482330322266, 19)
+q2 (0.0018634796142578125, 11)
+
+Creating index on plant_id and gardener_id...
+Running queries with index...
+q1 (0.0003192424774169922, 19)
+q2 (0.0001373291015625, 11)
+\n\nFastAPI tests:\nPractice 23: attempted=True, reason=None\n{'loaded': True, 'errors': [], 'responses': [{'path': '/garden/items/1', 'status_code': 200, 'json': {'item_id': 1, 'name': 'Planta 1', 'lot': 'LOT1001', 'expiry': '2026-12-31', 'price': 3.5}}]}\nPractice 25: attempted=True, reason=None\n{'loaded': True, 'errors': [], 'responses': [{'path': '/garden/sale', 'status_code': 200, 'json': {'status': 'sale_creada', 'detail': 'Simulación exitosa - Jardinería (Camilo Romero)'}}]}\nPractice 26: attempted=True, reason=None\n{'loaded': True, 'errors': [], 'responses': [{'path': '/', 'status_code': 200, 'json': {'status': 'ok', 'note': 'Visita /metrics para Prometheus'}}, {'path': '/metrics', 'status_code': 200, 'json': '# HELP app_cpu_percent CPU percent\n# TYPE app_cpu_percent gauge\napp_cpu_percent 0.0\n# HELP app_mem_used_bytes Memory used in bytes\n# TYPE app_mem_used_bytes gauge\napp_mem_used_bytes 0.0\n# HELP app_requests_total_example Example request counter\n# TYPE app_requests_total_example gauge\napp_requests_total_example 1.0\n# HELP assignment_info Assignment label (dummy metric)\n# TYPE assignment_info gauge\nassignment_info{assignment="garden",student="Camilo_Romero"} 1.0\n'}]}\n\nSyntax checks:\n\nFile checks:\n{'practice': 23, 'path': '/mnt/data/practicas_solutions_camilo_romero_garden/23-redis-caching', 'readme_exists': True, 'runsh_exists': True}\n{'practice': 24, 'path': '/mnt/data/practicas_solutions_camilo_romero_garden/24-database-optimization', 'readme_exists': True, 'runsh_exists': False}\n{'practice': 25, 'path': '/mnt/data/practicas_solutions_camilo_romero_garden/25-middleware-rate-limiting', 'readme_exists': True, 'runsh_exists': True}\n{'practice': 26, 'path': '/mnt/data/practicas_solutions_camilo_romero_garden/26-monitoring-profiling', 'readme_exists': True, 'runsh_exists': True}\n
